@@ -7,7 +7,7 @@ Scrape a specific website and gather information according to the specified requ
 ## Tools & Technologies
 - Visual Studio Code
 - Python
-- bs4 (
+- bs4 
 - nltk
 - prettytable
 - requests
